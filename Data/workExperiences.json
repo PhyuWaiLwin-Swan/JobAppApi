@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "title": "Senior Software Developer",
+    "company": "Tech Solutions Inc.",
+    "skills": ["C#", ".NET", "ASP.NET Core", "SQL Server", "Azure", "Team Leadership", "Agile Methodology"],
+    "startDate": "2020-03-01",
+    "endDate": null,
+    "description": "Led development of enterprise web applications using .NET technologies. Managed a team of 5 developers and implemented CI/CD pipelines.",
+    "technologies": ["C#", ".NET 6", "Entity Framework", "Azure DevOps", "Docker", "Kubernetes", "Redis"]
+  },
+  {
+    "id": 2,
+    "title": "Software Engineer",
+    "company": "Innovative Apps LLC",
+    "skills": ["JavaScript", "React", "Node.js", "MongoDB", "RESTful APIs", "Microservices"],
+    "startDate": "2018-06-01",
+    "endDate": "2020-02-28",
+    "description": "Developed full-stack web applications using React and Node.js. Designed and implemented RESTful APIs and database schemas.",
+    "technologies": ["React", "Node.js", "Express", "MongoDB", "AWS", "Jest", "Webpack"]
+  },
+  {
+    "id": 3,
+    "title": "Junior Developer",
+    "company": "StartUp Ventures",
+    "skills": ["Python", "Django", "PostgreSQL", "HTML/CSS", "Problem Solving", "Debugging"],
+    "startDate": "2016-01-01",
+    "endDate": "2018-05-31",
+    "description": "Started as an intern and progressed to full-time developer. Worked on various web projects and gained experience in full-stack development.",
+    "technologies": ["Python", "Django", "PostgreSQL", "JavaScript", "Bootstrap", "jQuery", "Linux"]
+  },
+  {
+    "id": 4,
+    "title": "Web Development Intern",
+    "company": "Digital Creations",
+    "skills": ["HTML5", "CSS3", "JavaScript", "Responsive Design", "Git", "UI/UX Principles"],
+    "startDate": "2015-06-01",
+    "endDate": "2015-08-31",
+    "description": "Assisted in building responsive websites and learned modern web development practices. Participated in code reviews and team meetings.",
+    "technologies": ["HTML5", "CSS3", "JavaScript", "jQuery", "Bootstrap", "Photoshop", "Git"]
+  }
+]
